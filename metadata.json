@@ -1,0 +1,6 @@
+{
+  "name": "Medieval vs Viking Chess",
+  "description": "An interactive 2D Chess battle between Medieval knights and Viking warriors. Battle against 'Jack C', a Gemini-powered bot with scaling ELO ratings and custom cinematic move animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
